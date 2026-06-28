@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Bootstrap Startup</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white" style="font-family: 'Poppins', sans-serif; color: #2d3748; line-height: 1.8;">
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top py-3 shadow-sm" id="mainNav" style="z-index: 1050;">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase tracking-wider" href="#hero" style="font-family: 'Montserrat', sans-serif; font-size: 1.1rem; color: #1a202c;">Free Bootstrap Startup</a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto me-4" id="myNav">
+                    <li class="nav-item"><a class="nav-link px-3 fw-semibold transition-all" href="#hero" style="color: #6c63ff;">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#about" style="color: #4a5568;">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#services" style="color: #4a5568;">Services</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#portfolio" style="color: #4a5568;">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#team" style="color: #4a5568;">Team</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#contact" style="color: #4a5568;">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-md px-4 rounded-pill text-white fw-medium shadow-sm transition" style="background-color: #6c63ff; border: none;">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <!-- Orange gradient ko hata kar premium image background laga diya hy dark overlay k sath -->
+    <section id="hero" class="position-relative overflow-hidden d-flex align-items-center text-white" style="background: linear-gradient(rgba(26, 32, 44, 0.85), rgba(43, 43, 75, 0.9)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80') no-repeat center center / cover; min-height: 100vh;">
+        <div class="container position-relative py-5" style="z-index: 2;">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="badge rounded-pill px-3 py-2 mb-3 text-uppercase tracking-wider fw-bold" style="background-color: rgba(108, 99, 255, 0.2); color: #9f9aff;">Next-Gen Platform</span>
+                    <h1 class="display-3 fw-extrabold mb-4 text-white" style="font-family: 'Montserrat', sans-serif; letter-spacing: -1px; line-height: 1.2;">Smart Startup Solutions</h1>
+                    <p class="mb-5 opacity-75" style="font-size: 1.2rem; max-width: 540px; font-weight: 300;">
+                        You can build a stunning, responsive website online flawlessly using our high-performance Bootstrap ecosystem.
+                    </p>
+                    <div class="d-sm-flex gap-3">
+                        <a href="#services" class="btn btn-lg px-5 rounded-pill text-white fw-semibold mb-3 mb-sm-0 shadow" style="background-color: #6c63ff; border: none;">
+                            Visit Our Demo
+                        </a>
+                        <a href="#about" class="btn btn-lg px-5 rounded-pill btn-outline-light fw-semibold">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <!-- <div class="col-lg-6 text-center text-lg-end">
+                    <img src="https://preview.colorlib.com/theme/startup2/img/hero-right.png" alt="Hero" class="img-fluid" style="max-height: 75vh; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE BANNER ===================== -->
+    <section class="bg-white position-relative mt-n5 shadow-sm rounded-4 mx-3 mx-md-5" style="z-index: 3; padding: 40px 20px; border: 1px solid #edf2f7;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 text-center">
+                    <p class="mb-0 fw-medium" style="font-size: 1.2rem; color: #4a5568;">
+                        With more than <strong class="fw-bold" style="color: #6c63ff; font-family: 'Montserrat', sans-serif;">20 years of experience</strong> we deliver world-class digital product design.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <!-- Orange circles ko badal kar premium branded minimal design dia hy -->
+    <section id="services" class="py-5 bg-white mt-4">
+        <div class="container py-4">
+            <div class="text-center mb-5 max-w-xl mx-auto">
+                <h2 class="fw-bold text-uppercase tracking-wide mb-2" style="font-family: 'Montserrat', sans-serif; font-size: 1.8rem;">What We Excel In</h2>
+                <div class="mx-auto rounded" style="width: 60px; height: 4px; background-color: #6c63ff;"></div>
+            </div>
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-4 col-md-6 text-center">
+                    <div class="d-flex mx-auto mb-4 align-items-center justify-content-center rounded-circle shadow-sm" style="width: 85px; height: 85px; background-color: #f3f0ff;">
+                        <i class="bi bi-palette fs-3" style="color: #6c63ff;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Graphic Design</h5>
+                    <p class="text-secondary small px-3">
+                        Crafting visual identities and digital assets that capture your brand's unique essence beautifully.
+                    </p>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center">
+                    <div class="d-flex mx-auto mb-4 align-items-center justify-content-center rounded-circle shadow-sm" style="width: 85px; height: 85px; background-color: #f3f0ff;">
+                        <i class="bi bi-code-slash fs-3" style="color: #6c63ff;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Web Design</h5>
+                    <p class="text-secondary small px-3">
+                        Developing ultra-fast, user-friendly, and highly optimized websites tailored for conversion.
+                    </p>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center">
+                    <div class="d-flex mx-auto mb-4 align-items-center justify-content-center rounded-circle shadow-sm" style="width: 85px; height: 85px; background-color: #f3f0ff;">
+                        <i class="bi bi-phone fs-3" style="color: #6c63ff;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Mobile Apps</h5>
+                    <p class="text-secondary small px-3">
+                        Building premium native and cross-platform mobile experiences with fluid user interaction.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="p-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&w=1000&q=80" alt="About" class="w-100 object-fit-cover" style="height: 580px; display: block;" onerror="this.src='https://picsum.photos/seed/startup-about-work/800/600'">
+                </div>
+                <div class="col-lg-6 text-white d-flex align-items-center p-5" style="background-color: #1a1a2e;">
+                    <div class="py-4 px-lg-5">
+                        <span class="text-uppercase tracking-widest fw-bold small mb-2 d-block" style="color: #9f9aff;">Our Philosophy</span>
+                        <h2 class="fw-bold mb-4 display-5" style="font-family: 'Montserrat', sans-serif;">Empowering individuals</h2>
+                        <p class="mb-4 opacity-75" style="font-weight: 300;">
+                            We believe that technology should serve people. Our process is designed around user empathy, seamless flows, and robust backend engineering.
+                        </p>
+                        <p class="mb-5 opacity-75" style="font-weight: 300;">
+                            From seed startups to established global brands, we bridge the gap between complex ideas and beautiful digital Realities.
+                        </p>
+                        <a href="#" class="btn px-4 py-2 rounded-pill text-white fw-medium shadow-sm" style="background-color: #6c63ff; border: none;">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO SECTION ===================== -->
+    <section id="portfolio" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-uppercase tracking-wide mb-2" style="font-family: 'Montserrat', sans-serif; font-size: 1.8rem;">Featured Works</h2>
+                <div class="mx-auto rounded" style="width: 60px; height: 4px; background-color: #6c63ff;"></div>
+            </div>
+            <div class="row g-4 position-relative">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Work 1" class="w-100 object-fit-cover rounded shadow-sm" style="height: 320px; display: block;">
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Work 2" class="w-100 object-fit-cover rounded shadow-sm" style="height: 320px; display: block;">
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Work 3" class="w-100 object-fit-cover rounded shadow-sm" style="height: 320px; display: block;">
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=80" alt="Work 4" class="w-100 object-fit-cover rounded shadow-sm" style="height: 320px; display: block;">
+                </div>
+                
+                <!-- Center Floating Overlay -->
+                <!-- Orange colors ko replace kr k brand matching purple key dia hy -->
+                <div class="position-absolute top-50 start-50 translate-middle text-center text-white rounded-4 p-4 shadow-lg border border-secondary" style="background: rgba(26,32,44,0.95); width: 320px; z-index: 5; backdrop-filter: blur(10px);">
+                    <h5 class="fw-bold mb-3" style="font-family: 'Montserrat', sans-serif;">Colorlib Mobile App</h5>
+                    <a href="#" class="btn btn-sm px-4 py-2 rounded-pill text-white fw-medium shadow-sm" style="background-color: #6c63ff; border: none;">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== HOW WE WORK SECTION ===================== -->
+    <section class="py-5" style="background-color: #fcfbff;">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <span class="text-uppercase tracking-widest fw-bold small mb-2 d-block" style="color: #6c63ff;">Our Workflow</span>
+                    <h2 class="fw-bold mb-4 display-6" style="font-family: 'Montserrat', sans-serif;">How We Work</h2>
+                    <p class="text-secondary mb-4">
+                        We maintain a structured deployment pipeline to eliminate bugs early and provide data-driven architectures for high retention rates.
+                    </p>
+                    <div class="d-flex gap-5 mt-5">
+                        <div class="text-start">
+                            <h3 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #6c63ff;">120+</h3>
+                            <small class="text-uppercase fw-semibold tracking-wider text-muted" style="font-size: 0.75rem;">Projects Delivered</small>
+                        </div>
+                        <div class="text-start">
+                            <h3 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #6c63ff;">50+</h3>
+                            <small class="text-uppercase fw-semibold tracking-wider text-muted" style="font-size: 0.75rem;">Global Clients</small>
+                        </div>
+                        <div class="text-start">
+                            <h3 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #6c63ff;">10+</h3>
+                            <small class="text-uppercase fw-semibold tracking-wider text-muted" style="font-size: 0.75rem;">Industry Awards</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="Work Process" class="w-100 object-fit-cover rounded-4 shadow-md" style="height: 500px; display: block;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TEAM SECTION ===================== -->
+    <section id="team" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-uppercase tracking-wide mb-2" style="font-family: 'Montserrat', sans-serif; font-size: 1.8rem;">Our Creative Team</h2>
+                <div class="mx-auto rounded" style="width: 60px; height: 4px; background-color: #6c63ff;"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-light">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&h=450&q=80" alt="Team 1" class="card-img-top object-fit-cover" style="height: 280px;">
+                        <div class="card-body text-center py-4 bg-white">
+                            <h6 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">John Doe</h6>
+                            <small class="d-block mb-3 text-muted fw-medium">Lead Designer</small>
+                            <div class="d-flex justify-content-center gap-3 fs-6">
+                                <a href="#" class="text-muted"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-light">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&h=450&q=80" alt="Team 2" class="card-img-top object-fit-cover" style="height: 280px;">
+                        <div class="card-body text-center py-4 bg-white">
+                            <h6 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Jane Smith</h6>
+                            <small class="d-block mb-3 text-muted fw-medium">Senior Developer</small>
+                            <div class="d-flex justify-content-center gap-3 fs-6">
+                                <a href="#" class="text-muted"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-light">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&h=450&q=80" alt="Team 3" class="card-img-top object-fit-cover" style="height: 280px;">
+                        <div class="card-body text-center py-4 bg-white">
+                            <h6 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Mike Johnson</h6>
+                            <small class="d-block mb-3 text-muted fw-medium">Growth Marketing</small>
+                            <div class="d-flex justify-content-center gap-3 fs-6">
+                                <a href="#" class="text-muted"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-light">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&h=450&q=80" alt="Team 4" class="card-img-top object-fit-cover" style="height: 280px;">
+                        <div class="card-body text-center py-4 bg-white">
+                            <h6 class="fw-bold mb-1" style="font-family: 'Montserrat', sans-serif; color: #1a202c;">Sarah Wilson</h6>
+                            <small class="d-block mb-3 text-muted fw-medium">Project Manager</small>
+                            <div class="d-flex justify-content-center gap-3 fs-6">
+                                <a href="#" class="text-muted"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FULL WIDTH SCENE IMAGE ===================== -->
+    <section class="p-0 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1500&q=80" alt="Scene" class="w-100 object-fit-cover" style="height: 450px; display: block;">
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bold text-uppercase tracking-wide mb-2" style="font-family: 'Montserrat', sans-serif; font-size: 1.8rem;">Get In Touch</h2>
+                        <div class="mx-auto rounded mb-3" style="width: 60px; height: 4px; background-color: #6c63ff;"></div>
+                        <p class="text-secondary small">Feel free to reach out to us for any questions or premium enterprise inquiries.</p>
+                    </div>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control border rounded-3 py-3 px-4 shadow-none" placeholder="Your Name" style="background-color: #fcfbff; border-color: #e2e8f0;" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control border rounded-3 py-3 px-4 shadow-none" placeholder="Your Email" style="background-color: #fcfbff; border-color: #e2e8f0;" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="text" class="form-control border rounded-3 py-3 px-4 shadow-none" placeholder="Subject" style="background-color: #fcfbff; border-color: #e2e8f0;">
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control border rounded-3 py-3 px-4 shadow-none" rows="5" placeholder="Your Message" style="background-color: #fcfbff; border-color: #e2e8f0;"></textarea>
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-lg px-5 rounded-pill text-white fw-semibold shadow-sm" style="background-color: #6c63ff; border: none;">
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="text-white pt-5 pb-4" style="background-color: #111122;">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-4">
+                    <a href="#hero" class="text-white text-decoration-none d-inline-block mb-2 fw-bold text-uppercase tracking-wider" style="font-family: 'Montserrat', sans-serif; font-size: 1rem;">Free Bootstrap Startup</a>
+                    <p class="small mb-0 opacity-50" style="max-width: 280px;">
+                        Making the world a better place through constructing elegant, high-performance digital hierarchies.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <a href="#hero" class="text-decoration-none small text-white opacity-50">Home</a>
+                        <a href="#about" class="text-decoration-none small text-white opacity-50">About</a>
+                        <a href="#services" class="text-decoration-none small text-white opacity-50">Services</a>
+                        <a href="#portfolio" class="text-decoration-none small text-white opacity-50">Portfolio</a>
+                        <a href="#team" class="text-decoration-none small text-white opacity-50">Team</a>
+                        <a href="#contact" class="text-decoration-none small text-white opacity-50">Contact</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex justify-content-lg-end gap-3 mb-3 fs-5">
+                        <a href="#" class="text-white opacity-50"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white opacity-50"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white opacity-50"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white opacity-50"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                    <p class="small mb-0 opacity-50">
+                        Copyright &copy; 2026 All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 <!-- Bootstrap 5 JS (Corrected Link) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Active nav on scroll using matching branded palette
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('#myNav .nav-link');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.style.color = '#4a5568';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.color = '#6c63ff';
+                }
+            });
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#myNav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                let navCollapse = document.getElementById('navContent');
+                let bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+                if (bsCollapse) bsCollapse.hide();
+            });
+        });
+    </script>
+</body>
+</html>
